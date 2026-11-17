@@ -1,0 +1,1 @@
+export type WeaponKind = 'sword' | 'axe' | 'staff' | 'dagger';
